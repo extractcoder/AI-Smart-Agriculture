@@ -1,0 +1,1 @@
+Synthetic demonstration dataset generated for this project. 22 crop labels, 90 rows per label. Do not claim field validity or real-world accuracy. Replace with validated local data for research conclusions.
